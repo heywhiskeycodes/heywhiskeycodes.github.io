@@ -38,7 +38,7 @@ body {
 
 .hero {
     height: 500px;
-    background-image: url("../Images/banner-bg.jpg");
+    background-image: url("images/banner-bg.jpg");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center center;
@@ -92,13 +92,13 @@ body {
 }
 
 .feature-one {
-    background-image: url("../Images/ads-img1.jpg");
+    background-image: url("images/ads-img1.jpg");
 }
 
 .feature-two {
     width: 48%;
     margin-right: 0;
-    background-image: url("../Images/ads-img2.jpg");
+    background-image: url("images/ads-img2.jpg");
 }
 
 .feature h2 {
@@ -107,7 +107,8 @@ body {
     font-size: 24px;
 }
 
-.feature a, .article a {
+.feature a,
+.article a {
     margin-left: 35px;
     color: white;
     text-decoration: none;
@@ -178,7 +179,7 @@ body {
     padding-top: 45px;
     color: white;
     text-align: center;
-    background-image: url("../Images/discount-img.jpg");
+    background-image: url("images/discount-img.jpg");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center center;
@@ -210,19 +211,19 @@ body {
 }
 
 .article-one {
-    background-image: url("../Images/ads-img3.jpg");
+    background-image: url("images/ads-img3.jpg");
 }
 
 .article-two {
-    background-image: url("../Images/ads-img4.jpg");
+    background-image: url("images/ads-img4.jpg");
 }
 
 .article-three {
-    background-image: url("../Images/ads-img5.jpg");
+    background-image: url("images/ads-img5.jpg");
 }
 
 .article-four {
-    background-image: url("../Images/ads-img6.jpg");
+    background-image: url("images/ads-img6.jpg");
     margin-right: 0;
 }
 
@@ -297,7 +298,7 @@ body {
 .footer {
     padding: 40px 7% 20px 7%;
     color: white;
-    background-image: url("../Images/footer-img.jpg");
+    background-image: url("images/footer-img.jpg");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center center;
